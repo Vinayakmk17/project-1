@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #bigbox{
+        display: flex;
+    }
+    .box{
+        border:5px solid red;
+        margin:10px;
+        width:100px;
+        height:100px;
+    }
+    #down{
+    display: flex;
+    flex-direction: row;
+}
+</style>
+<body>
+    <div id="bigbox" style="border:1px solid black; width:500px; height:500px; position:relative;">
+        <div style="border:1px solid red; width:160px; height:450px; margin:20px;"></div>
+        <div style="border:1px solid green; width:160px; height:160px; margin:30px;"></div>
+        <div style="border:1px solid rgb(21, 14, 204); width:160px; height:160px; margin:0px; position:absolute; top:220px; left:120px;"></div> <!-- Fixed 3rd green box -->
+        <div id="down" style="border:1px solid rgb(15, 209, 41); width:320px; height:160px; margin:30px;"></div>
+    </div>
+</body>
